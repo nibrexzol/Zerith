@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Zerith | Personal Gateway</title>
+  <meta name="description" content="Zerith personal developer profile and digital identity." />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="space"></canvas>
+
+  <div class="mesh"></div>
+
+  <div class="ambient">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="orb orb-three"></span>
+  </div>
+
+  <div class="scanline"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header">
+    <a href="#" class="brand">
+      <span class="brand-mark">Z</span>
+      <span>Zerith</span>
+    </a>
+
+    <div class="availability">
+      <span></span>
+      Available for digital systems
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero-card" data-tilt>
+      <div class="profile-shell">
+        <div class="avatar-frame">
+          <div class="avatar-ring"></div>
+          <img
+            src="avatar.png"
+            alt="Zerith"
+            class="avatar"
+            onerror="this.style.display='none'; this.parentElement.classList.add('missing-avatar')"
+          />
+        </div>
+
+        <div class="intro">
+          <p class="eyebrow">Software Developer</p>
+          <h1>Zerith</h1>
+          <p class="lead">
+            I design and build polished digital systems with clean logic,
+            sharp interfaces, and serious attention to detail.
+          </p>
+        </div>
+      </div>
+
+      <div class="statement">
+        <span>Core Statement</span>
+        <p>
+          Professional execution, structured thinking, and premium digital presence.
+          Built to look clean, feel smooth, and work without noise.
+        </p>
+      </div>
+
+      <div class="stack-row">
+        <div>
+          <strong>JavaScript</strong>
+          <span>Main Language</span>
+        </div>
+
+        <div>
+          <strong>Node.js</strong>
+          <span>Backend Logic</span>
+        </div>
+
+        <div>
+          <strong>Discord.js</strong>
+          <span>Bot Systems</span>
+        </div>
+
+        <div>
+          <strong>UI Design</strong>
+          <span>Interfaces</span>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="https://discord.com/users/572273826830876682" target="_blank" rel="noopener noreferrer">
+          <span>Discord</span>
+          <b>Connect</b>
+        </a>
+
+        <a href="https://github.com/nibrexzol" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <b>Code</b>
+        </a>
+
+        <a href="https://x.com/nibrexzol" target="_blank" rel="noopener noreferrer">
+          <span>X</span>
+          <b>Updates</b>
+        </a>
+
+        <a href="https://instagram.com/nibrexzol" target="_blank" rel="noopener noreferrer">
+          <span>Instagram</span>
+          <b>Profile</b>
+        </a>
+      </div>
+    </section>
+
+    <section class="side-panel">
+      <div class="panel-card" data-tilt>
+        <span class="number">01</span>
+        <h2>Clean Architecture</h2>
+        <p>
+          Structured code, readable logic, and systems built with long-term control in mind.
+        </p>
+      </div>
+
+      <div class="panel-card" data-tilt>
+        <span class="number">02</span>
+        <h2>Premium Interfaces</h2>
+        <p>
+          Dark luxury visuals, smooth interactions, responsive layouts, and strong first impressions.
+        </p>
+      </div>
+
+      <div class="panel-card" data-tilt>
+        <span class="number">03</span>
+        <h2>System Builder</h2>
+        <p>
+          Web experiences, automation tools, Discord systems, APIs, dashboards, and backend workflows.
+        </p>
+      </div>
+
+      <div class="terminal-card" data-tilt>
+        <div class="terminal-top">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="terminal-body">
+          <p><b>zerith.init</b></p>
+          <p class="muted">Loading developer profile</p>
+          <p class="muted">Syncing interface systems</p>
+          <p class="success">Status: Online</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Zerith</span>
+    <span>Personal Gateway</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
